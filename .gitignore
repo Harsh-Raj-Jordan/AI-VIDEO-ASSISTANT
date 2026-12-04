@@ -1,0 +1,51 @@
+# ── Environment & Secrets ──────────────────────────────────────────────────────
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# ── Virtual Environments ───────────────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Project Runtime Artifacts ──────────────────────────────────────────────────
+downloads/
+vector_db/
+*.wav
+*.mp3
+*.mp4
+*.webm
+*.m4a
+*.mkv
+*.mov
+
+# ── Python Bytecode & Caches ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.Python
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ty_cache/
+.coverage
+htmlcov/
+
+# ── Logs & Temporary Files ─────────────────────────────────────────────────────
+*.log
+*.tmp
+*.bak
+
+# ── IDE & OS Files ─────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
