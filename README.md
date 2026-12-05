@@ -2,6 +2,8 @@
 
 Turn long YouTube videos, recorded meetings, and lectures into structured notes, actionable takeaways, and an interactive Q&A assistant—supporting both **English** and **Hinglish** audio.
 
+**Live App:** [AI Video Assistant on Streamlit Community Cloud](https://harsh-raj-jordan-ai-video-assistant-app-dtprji.streamlit.app/)
+
 ---
 
 ## Problem Statement
@@ -151,3 +153,22 @@ uv run streamlit run app.py
 ```powershell
 uv run python main.py
 ```
+
+---
+
+## Deployment (Streamlit Community Cloud)
+
+The application is deployed and accessible at:
+- **Live URL:** https://harsh-raj-jordan-ai-video-assistant-app-dtprji.streamlit.app/
+
+### Deployment Configuration
+1. **Repository Entrypoint:** `app.py` with dependencies in `requirements.txt` and theme settings in `.streamlit/config.toml`.
+2. **System Packages (`packages.txt`):** Ensure `ffmpeg` and `nodejs` are included for audio extraction/conversion (`yt-dlp` and `pydub`).
+3. **Secrets Management:** Configure your API keys and model settings under **App settings → Secrets** in Streamlit Community Cloud:
+   ```toml
+   GROQ_API_KEY = "your_groq_api_key"
+   GROQ_MODEL = "openai/gpt-oss-20b"
+   WHISPER_MODEL = "small"
+   SARVAM_API_KEY = "your_sarvam_api_key"
+   SARVAM_STT_MODEL = "saaras:v2.5"
+   ```
