@@ -1,13 +1,3 @@
----
-title: Ai Video Assistant
-emoji: 🔥
-colorFrom: yellow
-colorTo: blue
-sdk: docker
-app_port: 7860
-pinned: false
----
-
 # AI Video Assistant
 
 Turn long YouTube videos, recorded meetings, and lectures into structured notes, actionable takeaways, and an interactive Q&A assistant—supporting both **English** and **Hinglish** audio.
